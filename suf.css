@@ -21,8 +21,7 @@ main {
 button{
     border-radius:4px;
     background-color:#596D58;
-    width:4rem;
-
+    font-size:1rem;
 }
 
 #quote{
@@ -52,6 +51,10 @@ label{
     padding:3.5em 5em 1.5em 1.5em;
     display:flex;
     flex-direction:column;
+}
+
+.down{
+    padding-bottom:4em;
 }
 
 .logo img{
